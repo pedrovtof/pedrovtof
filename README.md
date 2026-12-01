@@ -22,7 +22,6 @@
 ### Portfolio
 
 - https://portfolio-two-blush-90.vercel.app/
-- https://www.nievo.site/
 
 ---
 
