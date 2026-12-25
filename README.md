@@ -1,20 +1,23 @@
+# About me
+
 <div align="center">
   <h2>Good morning, afternoon and night! 👋</h2>
 </div>
 
 <div align="justify">
-  <h3> Hy there, I am Pedro Fonseca </h3> 
-  <p>I am a Software Developer with a specialized background in Database Reliability and Cloud Infrastructure..</p>
-  
-  <p>I bridge the gap between development and operations. While my career started in Support and DBA roles—managing complex environments like SQL Server, my focus has always been on automation and development. I am now fully dedicated to Engineering roles where I can build software that solves big world problems.</p>
 
-  <p>My primary focus is on Backend Development using Java and Python. I also work with JavaScript (React/Next.js) for frontend applications.</p>
+<h3> Hy there, I am Pedro Fonseca </h3>
 
-  <p>Unlike many developers, I feel at home with the database layer. I have extensive experience managing and querying  PostgreSQL, MySQL, ClickHouse, BiqQuery and SQL Server . I am also proficient in Docker, Kubernetes, and Terraform, ensuring that the applications I build are easy to deploy and scale.</p>
+<p>I’m a software developer specializing in database reliability and cloud infrastructure.</p>
+
+<p>I have hands-on experience with C#/.NET, Python, Node.js, and a broad range of relational and distributed databases, including SQL Server, PostgreSQL, MySQL, Oracle, MongoDB, and ClickHouse.</p>
+
+<p>I work across the software lifecycle, from data modeling, query optimization, and large-scale data operations to building scalable microservices, REST APIs, and cloud deployments. My cloud and infrastructure experience includes GCP, OCI, AWS, Docker, Kubernetes, and Terraform.</p>
+
+<p>My main focus is backend development with .NET and Python. I also build frontend applications with JavaScript, React, and Next.js. I’m comfortable working close to the database layer and designing systems that are reliable, performant, and easy to scale.</p>
+
+<p>I’m a Linux enthusiast, especially fond of Debian, and I prefer open-source tools and solutions. Outside of software development, I enjoy experimenting with hardware and automation using Arduino.</p>
   
-  <p>I am a Linux enthusiast (specifically Debian) and I prioritize Open Source solutions in my stack. I believe in the <strong>power of open-source</strong> </p>
-  
-  <p>I enjoy experimenting with hardware and automation using Arduino.</p>
 </div>
 
 ---
@@ -28,7 +31,9 @@
 ### Projects
 
 - [Airflow - Transfer data from PSQL-MYSQL to Clickhouse](https://github.com/pedrovtof/Python-Airflow-transfer-data)
-- [Finance helper](https://github.com/pedrovtof/Controle-de-orcamento)
+- [Sofia - rede social open-source](https://github.com/pedrovtof/Nievo-Sofia)
+- [Framework AI](https://github.com/pedrovtof/Nievo-AI)
+- [Easy Finance - Plataforma de controle financeiro](https://github.com/pedrovtof/Nievo-easy-fin)
 
 ---
 
